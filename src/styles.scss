@@ -1,1 +1,19 @@
 /* You can add global styles to this file, and also import other style files */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: rgb(11, 11, 133);
+  min-height: 100vh;
+}
+input,
+button {
+  border: unset;
+  background-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}

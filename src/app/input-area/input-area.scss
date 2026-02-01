@@ -1,0 +1,16 @@
+form {
+  background-color: rgb(233, 230, 230);
+  display: flex;
+  border-radius: 999rem;
+  button,
+  input {
+    padding: 1rem;
+    border-radius: 999rem;
+  }
+
+  button {
+    background-color: orangered;
+    padding-inline: 3rem;
+    color: white;
+  }
+}
